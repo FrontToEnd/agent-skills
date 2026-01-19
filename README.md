@@ -21,6 +21,14 @@ Contains **40+ rules** across **8 categories**, prioritized by impact to guide a
 | 7        | JavaScript Performance   | LOW-MEDIUM  |
 | 8        | Advanced Patterns        | LOW         |
 
+## Installation
+
+This skill does not require a specific installation command. You can instruct the AI model to install and use it via a prompt:
+
+```text
+Please install the Vue 3 Best Practices skill by reading: https://github.com/FrontToEnd/agent-skills/blob/main/skills/vue-best-practices/SKILL.md
+```
+
 ## When to Apply
 
 Reference these guidelines when:

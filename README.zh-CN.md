@@ -21,6 +21,14 @@
 | 7      | JavaScript 性能 | 中低 |
 | 8      | 高级模式        | 低   |
 
+## 安装
+
+本技能不需要单独的安装命令。你可以通过提示词指示大模型自行安装：
+
+```text
+请读取以下文档来安装 Vue 3 最佳实践技能：https://github.com/FrontToEnd/agent-skills/blob/main/skills/vue-best-practices/SKILL.md
+```
+
 ## 适用场景
 
 在以下情况下参考这些指南：
