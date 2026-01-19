@@ -1,3 +1,5 @@
+[English](README.md) | [中文](README.zh-CN.md)
+
 # Vue Best Practices Skill
 
 > Vue 3 and Nuxt performance optimization guidelines for AI agents and developers.
